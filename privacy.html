@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>深蓝利刃 · 隐私政策</title>
+<style>
+ body{margin:0;background:#0a141c;color:#d7e8f3;font:16px/1.85 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif}
+ .wrap{max-width:760px;margin:0 auto;padding:32px 20px 64px}
+ h1{font-size:26px;margin:0 0 6px;color:#eaf6ff}
+ .sub{color:#8fb4cc;font-size:13px;margin-bottom:24px}
+ h2{font-size:17px;margin:26px 0 8px;color:#8fd7ff}
+ p{margin:0 0 10px;color:#c6dcea}
+ ul{margin:6px 0 12px 20px;padding:0}
+ li{margin:4px 0}
+ a{color:#66c8f0;word-break:break-all}
+ table{width:100%;border-collapse:collapse;margin:8px 0 14px;font-size:14px}
+ th,td{border:1px solid #1e3a4c;padding:8px 10px;text-align:left;vertical-align:top}
+ th{background:#0f2231;color:#9ed6f5;font-weight:600;white-space:nowrap}
+ .foot{margin-top:34px;color:#7f9db2;font-size:13px;border-top:1px solid #1b2f3d;padding-top:16px}
+</style></head><body><div class="wrap">
+<h1>深蓝利刃 · 隐私政策</h1>
+<div class="sub">更新日期：2026-11-28　生效版本：0.2.0 及以后　开发者：死神永生（个人开发者）</div>
+
+<p>《深蓝利刃》是一款单机海战游戏。我们非常重视你的个人信息保护。本政策说明本游戏如何处理你的信息，
+以及为满足实名认证与防沉迷法规而接入的第三方 SDK 的情况。<b>请在首次进入游戏前仔细阅读，并点「同意并开始」后再开始游戏。</b></p>
+
+<h2>一、本游戏自身收集哪些信息</h2>
+<p><b>不收集、不上传、不共享任何个人信息。</b>本游戏核心玩法完全离线，不需要账号，不需要登录。</p>
+<ul>
+  <li>游戏进度、金币、装备、设置等数据仅以本地文件（WebView localStorage）形式保存在你的设备上，不会离开设备；卸载即删除。</li>
+  <li>本游戏<b>自身不读取</b> AndroidID / OAID / IMEI / MAC 等设备标识，也不读取位置、通讯录、相册、剪贴板、相机、麦克风。</li>
+  <li>本游戏不含广告 SDK、不做用户画像、不做推送、不含第三方统计 SDK。</li>
+  <li>游戏内的「玩家标识」为<b>首次启动时随机生成</b>的字符串，与设备硬件信息无关，仅用于让 TapTap 防沉迷服务区分不同玩家。</li>
+</ul>
+
+<h2>二、第三方 SDK：TapTap SDK（实名认证与防沉迷）</h2>
+<p>为满足国家新闻出版署《关于防止未成年人沉迷网络游戏的通知》等法规要求，本游戏接入了 TapTap 官方 SDK，
+用于<b>账号登录、实名认证与防沉迷校验</b>。该 SDK <b>只在你点击「同意并开始」之后才会初始化</b>并读取下列信息。</p>
+<table>
+  <tr><th>项目</th><th>内容</th></tr>
+  <tr><td>SDK 名称</td><td>TapTap SDK（TapSDK）：tap-core、tap-login、tap-compliance，版本 4.11.1</td></tr>
+  <tr><td>开发者名称</td><td>易玩（上海）网络科技有限公司（TapTap）</td></tr>
+  <tr><td>使用目的</td><td>TapTap 账号登录、未成年人实名认证、防沉迷（可玩时段与时长）校验</td></tr>
+  <tr><td>使用场景</td><td>首次进入游戏时完成实名认证；每次启动与进入对局前进行防沉迷校验</td></tr>
+  <tr><td>收集的个人信息类型</td><td>设备标识符（AndroidID / OAID）、设备型号、操作系统版本、网络连接状态、IP 地址；完成登录后还会使用 TapTap 账号的 openId</td></tr>
+  <tr><td>申请的系统权限</td><td>网络访问（android.permission.INTERNET）、访问网络状态（android.permission.ACCESS_NETWORK_STATE）</td></tr>
+  <tr><td>收集方式</td><td>SDK 在本机读取上述设备信息，并通过 HTTPS 加密传输至 TapTap 服务器进行校验</td></tr>
+  <tr><td>频次与时机</td><td>每次应用启动、SDK 初始化时读取一次设备信息；实名/防沉迷校验时发起一次网络请求；对局中每 30 秒复查一次可玩状态（仅访问本地缓存结果，不上传新信息）</td></tr>
+  <tr><td>第三方隐私政策</td><td><a href="https://www.taptap.cn/doc/privacy-policy/" target="_blank" rel="noopener">https://www.taptap.cn/doc/privacy-policy/</a></td></tr>
+</table>
+<p>实名认证时你填写的姓名、身份证号由 TapTap SDK 直接提交给 TapTap 进行核验，<b>本游戏不保存、不读取、不上传</b>这些资料。</p>
+
+<h2>三、数据存储与保留</h2>
+<ul>
+  <li>本地：游戏存档保存在你的设备内，卸载即删除。</li>
+  <li>TapTap 侧：实名认证与防沉迷记录由 TapTap 按其隐私政策保存与处理，本游戏无权读取实名资料本体，只能获得「是否可玩 / 剩余时长」的结果。</li>
+</ul>
+
+<h2>四、你的权利</h2>
+<ul>
+  <li>你可以在首次进入游戏时不点「同意并开始」而直接退出，此时本游戏不会初始化任何第三方 SDK，也不会读取任何信息。</li>
+  <li>你可以随时通过卸载本游戏删除全部本地数据。</li>
+  <li>如需注销或查询实名信息，请通过 TapTap 客户端「设置 → 账号与安全」或 TapTap 隐私政策中的渠道处理。</li>
+</ul>
+
+<h2>五、未成年人保护</h2>
+<p>本游戏无充值、无内购、无社交功能，并已接入 TapTap 实名认证与防沉迷：未成年人按国家规定限制可玩时段与时长，
+超出限制将无法进入游戏。请在家长指导下安排游戏时间，适度游玩。</p>
+
+<h2>六、政策变更</h2>
+<p>如本政策发生变更，我们会在本页面更新并标注日期；重大变更会在游戏内提示。</p>
+
+<h2>七、健康游戏忠告</h2>
+<p>抵制不良游戏，拒绝盗版游戏。注意自我保护，谨防受骗上当。适度游戏益脑，沉迷游戏伤身。合理安排时间，享受健康生活。</p>
+
+<h2>八、联系我们</h2>
+<p>如对本政策有疑问或需要行使个人信息相关权利，可通过 TapTap《深蓝利刃》应用页面的开发者联系方式与我们联系。</p>
+
+<div class="foot">本页为《深蓝利刃》官方隐私政策。游戏内「健康游戏忠告 → 查看完整隐私政策」可查看同一内容；
+也可通过「关于 → 隐私政策 → 在浏览器中打开完整隐私政策」访问本页面。</div>
+</div></body></html>
